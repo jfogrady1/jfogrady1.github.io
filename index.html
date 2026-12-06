@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John F. O'Grady, PhD | Bioinformatics &amp; Integrative Genomics</title>
+  <meta name="description" content="John F. O'Grady, PhD: postdoctoral researcher in animal genomics at ETH Zurich. Integrative genomics, molecular QTL mapping, transcriptomics and machine learning.">
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/92577843?v=4">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">J. F. O'Grady</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/92577843?v=4" alt="John F. O'Grady">
+    <div>
+      <p class="eyebrow">Bioinformatics · Integrative Genomics · Animal Genomics</p>
+      <h1>John Francis O'Grady, PhD</h1>
+      <p class="lead">Postdoctoral Researcher in the Animal Genomics Group at <strong>ETH Zurich</strong>. I connect genetic variation to gene expression and disease, combining population-scale transcriptomics, molecular QTL mapping and machine learning in livestock and humans.</p>
+      <div class="links">
+        <a class="btn" href="https://github.com/jfogrady1" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=VRVpoWoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://ie.linkedin.com/in/john-francis-o-grady-ph-d-936a411a5" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="wrap stats">
+    <div><span>17+</span>publications &amp; preprints</div>
+    <div><span>220+</span>citations</div>
+    <div><span>4</span>Nature Genetics papers</div>
+    <div><span>FarmGTEx</span>consortium contributor</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap section">
+    <h2>About</h2>
+    <p>I completed my PhD at <strong>University College Dublin</strong> (UCD Animal Genomics Group) with the thesis <em>"Integrative and comparative genomics of tuberculosis disease in humans and livestock."</em> In it I used RNA-seq, imputed genotypes and GWAS summary statistics to study how regulatory variation shapes the host response to mycobacterial infection.</p>
+    <p>At ETH Zurich I work on large-scale functional genomics resources for farm animals. I contribute to the <strong>FarmGTEx</strong> consortium's multi-tissue and single-cell atlases of gene regulation in cattle and sheep. I build reproducible pipelines that run on HPC clusters, and I teach integrative genomics at international summer schools.</p>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section id="capabilities" class="wrap section">
+    <h2>Capabilities</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Molecular QTL mapping</h3>
+        <p>cis-eQTL, response-eQTL (reQTL), cell-type interaction eQTL (ieQTL) and splicing QTL (sQTL) mapping, with appropriate multiple-testing correction and covariate and population-structure control.</p>
+      </article>
+      <article class="card">
+        <h3>Integrative genomics</h3>
+        <p>Transcriptome-wide association studies (TWAS), and integrating GWAS summary statistics with eQTL data to prioritise causal genes for complex traits and disease susceptibility.</p>
+      </article>
+      <article class="card">
+        <h3>Transcriptomics</h3>
+        <p>Bulk RNA-seq processing from raw FASTQ files, differential expression and splicing, gene-set enrichment analysis, and computational deconvolution of bulk data using single-cell references.</p>
+      </article>
+      <article class="card">
+        <h3>Population &amp; statistical genetics</h3>
+        <p>Variant calling and genotype imputation from RNA-seq and SNP arrays, genotype QC, population structure inference, and GWAS in cattle, sheep, poultry and humans.</p>
+      </article>
+      <article class="card">
+        <h3>Machine learning for diagnostics</h3>
+        <p>Classification models built on transcriptomic and time-series data, with feature engineering, cross-validation and robust evaluation. This includes a blood RNA-seq classifier for bovine tuberculosis.</p>
+      </article>
+      <article class="card">
+        <h3>Single-cell &amp; multi-omics</h3>
+        <p>Single-cell expression atlases, cell-type-specific regulatory effects, and integrative analysis of epigenomic and transcriptomic data from host–pathogen experiments.</p>
+      </article>
+    </div>
+
+    <h3 class="sub">Tools &amp; environment</h3>
+    <ul class="tags">
+      <li>R</li><li>Bioconductor</li><li>Python</li><li>Jupyter</li><li>scikit-learn</li>
+      <li>Bash</li><li>Snakemake</li><li>HPC / SLURM</li><li>Git</li>
+      <li>RNA-seq</li><li>scRNA-seq</li><li>SNP arrays &amp; WGS</li><li>GWAS / TWAS</li><li>eQTL / sQTL</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="wrap section">
+    <h2>Featured projects</h2>
+    <div class="grid">
+      <article class="card project">
+        <h3><a href="https://github.com/jfogrady1/Bovine_eQTL_TWAS" target="_blank" rel="noopener">Bovine eQTL &amp; TWAS</a></h3>
+        <p>Peripheral blood RNA-seq from 123 control and <em>M. bovis</em>-infected cattle: 2,592 differentially expressed genes, thousands of cis-eQTLs, and a TWAS that identified 115 candidate bTB susceptibility genes.</p>
+        <p class="meta">R · Snakemake · <a href="https://doi.org/10.1038/s42003-025-07846-x" target="_blank" rel="noopener">Communications Biology 2025</a></p>
+      </article>
+      <article class="card project">
+        <h3><a href="https://github.com/jfogrady1/Human_TB_reQTL" target="_blank" rel="noopener">Human TB reQTL</a></h3>
+        <p>An in vivo eQTL study of 48 active TB patients across treatment, using 240 whole-blood RNA-seq samples. It identified 5,356 cis-eQTLs, 790 reQTLs and 1,098 cell-type interaction eQTLs, with genotypes called directly from the transcriptomes.</p>
+        <p class="meta">R · deconvolution · Communications Medicine 2026</p>
+      </article>
+      <article class="card project">
+        <h3><a href="https://github.com/jfogrady1/ML4Tb" target="_blank" rel="noopener">ML4Tb</a></h3>
+        <p>Machine-learning classification of <em>M. bovis</em>-infected cattle from peripheral blood RNA-seq, as a candidate new diagnostic for bovine tuberculosis.</p>
+        <p class="meta">Python · Jupyter · eLife 2026</p>
+      </article>
+      <article class="card project">
+        <h3><a href="https://github.com/jfogrady1/bovinesQTL" target="_blank" rel="noopener">Bovine sQTL</a></h3>
+        <p>Differential splicing and splicing-QTL analyses of blood RNA-seq data from cattle with and without bTB.</p>
+        <p class="meta">Python</p>
+      </article>
+      <article class="card project">
+        <h3><a href="https://github.com/jfogrady1/DTW-KNN" target="_blank" rel="noopener">DTW-KNN</a></h3>
+        <p>A k-nearest-neighbours classifier using dynamic time warping for time-series data, with companion feature-engineering work.</p>
+        <p class="meta">Python · Jupyter</p>
+      </article>
+      <article class="card project">
+        <h3><a href="https://github.com/jfogrady1/EU-LI-PHE_Workshop" target="_blank" rel="noopener">EU-LI-PHE Workshop</a></h3>
+        <p>Course material I wrote and taught as lead tutor at a COST Action summer school. It covers population structure, differential expression, GSEA, and cis- and interaction eQTL mapping in R.</p>
+        <p class="meta">R · Teaching</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications" class="wrap section">
+    <h2>Selected publications</h2>
+    <p class="note">The full list is on <a href="https://scholar.google.com/citations?user=VRVpoWoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
+    <h3 class="sub">First author</h3>
+    <ol class="pubs">
+      <li><strong>O'Grady JF</strong>, Ivich A, McHugo GP, <em>et al.</em> A new diagnostic modality for bovine tuberculosis: accurate and robust classification of infected cattle using transcriptomics and machine learning. <span class="venue">eLife</span> (2026).</li>
+      <li><strong>O'Grady JF</strong>, Leonard AS, Li H, Fang L, Pausch H, Gormley IC, Gordon SV, <em>et al.</em> Genetic control of the transcriptional response to active tuberculosis disease and treatment. <span class="venue">Communications Medicine</span> (2026).</li>
+      <li><strong>O'Grady JF</strong>, McHugo GP, Ward JA, Hall TJ, <em>et al.</em> Integrative genomics sheds light on the immunogenetics of tuberculosis in cattle. <span class="venue">Communications Biology</span> 8, 479 (2025). <a href="https://doi.org/10.1038/s42003-025-07846-x" target="_blank" rel="noopener">doi</a></li>
+    </ol>
+
+    <h3 class="sub">Consortium &amp; collaborative</h3>
+    <ol class="pubs">
+      <li>Fang L, Teng J, Lin Q, <em>et al.</em> The farm animal genotype–tissue expression (FarmGTEx) project. <span class="venue">Nature Genetics</span> 57, 786–796 (2025).</li>
+      <li>Han B, Li H, Zheng W, <em>et al.</em> A multi-tissue single-cell expression atlas in cattle. <span class="venue">Nature Genetics</span> 57, 2546–2561 (2025).</li>
+      <li>Gong M, Zhuang Z, Sun X, <em>et al.</em> A multi-tissue atlas of genetic regulatory effects in sheep. <span class="venue">Nature Genetics</span> (2026).</li>
+      <li>Ward JA, Ng'ang'a SI, Randhawa IAS, McHugo GP, <strong>O'Grady JF</strong>, <em>et al.</em> Genomic insights into the population history and adaptive traits of Latin American Criollo cattle. <span class="venue">Royal Society Open Science</span> 11(3) (2024).</li>
+      <li>Clark EL, Amaral A, <em>et al.</em> Establishing the ELIXIR Domestic Animals Genome and Phenome Community. <span class="venue">F1000Research</span> 15 (2026).</li>
+    </ol>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="wrap section contact">
+    <h2>Get in touch</h2>
+    <p>I'm happy to discuss collaborations, consortium work or bioinformatics questions.</p>
+    <div class="links">
+      <a class="btn" href="https://github.com/jfogrady1" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=VRVpoWoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a class="btn" href="https://ie.linkedin.com/in/john-francis-o-grady-ph-d-936a411a5" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>© <span id="year"></span> John Francis O'Grady · Animal Genomics, ETH Zurich</p>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
